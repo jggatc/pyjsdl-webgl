@@ -1,0 +1,8 @@
+Libtest
+
+The libtest script tests the functionality of the Pyjsdl library, capable of running with Transcrypt/Pyjsdl or Python/Pygame. To test Pyjsdl, the system should have Transcrypt installed and the pyjsdl and lib folders on script path. The libtest.py script in package root executes the tests in the test folder. The lib folder contains the Pixi.js library that the libtest.html page loads with a script link. Transcrypt compiled code in __target__ folder is run in a web browser from libtest.html in root folder with local server running. Tests are compiled with Transcrypt with -da option to activate assertions with command:
+
+'transcrypt -n -da libtest.py'
+
+The tests run one test per frame through pyjsdl setup and report results to a log element in the page. A test can be selectively run by adding the test module name to the tests list in libtest.py or the command line can include module names. The webgl_test module exercises the WebGL display path, including GL transforms and filters.
+

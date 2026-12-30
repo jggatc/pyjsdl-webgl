@@ -1,0 +1,14 @@
+0.29    2026-12-30
+-add display path rendered on WebGL canvas backed by Pixi.js.
+-add sprite pooling with per-surface GPU texture caching.
+-add GL transforms with transform module use_gl option.
+-add filters module with Pixi BlurFilter, AlphaFilter,
+ ColorMatrixFilter, NoiseFilter.
+-add SceneRender in sprite module and standalone scenerender.py.
+-add mixer with web audio.
+-add key get_pressed.
+-revise surface blit with blend.
+-revise mask from_threshold method.
+-add mask to_surface method.
+-add __libname__ identifier.
+

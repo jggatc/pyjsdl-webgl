@@ -1,0 +1,230 @@
+"""
+**Constants**
+
+Constants are defined as in Pygame/SDL and JavaScript events. Examine constants.py for information on the constants. The constant variables are imported into the Pyjsdl module namespace.
+"""
+
+
+KMOD_ALT = 4
+KMOD_CAPS = 0
+KMOD_CTRL = 2
+KMOD_LALT = 4
+KMOD_LCTRL = 2
+KMOD_LMETA = 0
+KMOD_LSHIFT = 1
+KMOD_META = 0
+KMOD_MODE = 0
+KMOD_NONE = 0
+KMOD_NUM = 0
+KMOD_RALT = 4
+KMOD_RCTRL = 2
+KMOD_RMETA = 0
+KMOD_RSHIFT = 1
+KMOD_SHIFT = 1
+K_0 = 48
+K_1 = 49
+K_2 = 50
+K_3 = 51
+K_4 = 52
+K_5 = 53
+K_6 = 54
+K_7 = 55
+K_8 = 56
+K_9 = 57
+K_ALT = 18
+K_AMPERSAND = 38
+K_ASTERISK = 42
+K_AT = 64
+K_BACKQUOTE = 96
+K_BACKSLASH = 92
+K_BACKSPACE = 8
+K_BREAK = 0x40000048
+K_CAPSLOCK = 0x40000039
+K_CARET = 94
+K_CLEAR = 0x4000009c
+K_COLON = 58
+K_COMMA = 44
+K_CTRL = 17
+K_DELETE = 127
+K_DOLLAR = 36
+K_DOWN = 0x40000051
+K_END = 0x4000004d
+K_EQUALS = 61
+K_ESCAPE = 27
+K_EURO = 0x20AC
+K_EXCLAIM = 33
+K_F1 = 0x4000003a
+K_F2 = 0x4000003b
+K_F3 = 0x4000003c
+K_F4 = 0x4000003d
+K_F5 = 0x4000003e
+K_F6 = 0x4000003f
+K_F7 = 0x40000040
+K_F8 = 0x40000041
+K_F9 = 0x40000042
+K_F10 = 0x40000043
+K_F11 = 0x40000044
+K_F12 = 0x40000045
+K_F13 = 0x40000068
+K_F14 = 0x40000069
+K_F15 = 0x4000006a
+K_GREATER = 62
+K_HASH = 35
+K_HELP = 0x40000075
+K_HOME = 0x4000004a
+K_INSERT = 0x40000049
+K_KP0 = 0x40000062
+K_KP1 = 0x40000059
+K_KP2 = 0x4000005a
+K_KP3 = 0x4000005b
+K_KP4 = 0x4000005c
+K_KP5 = 0x4000005d
+K_KP6 = 0x4000005e
+K_KP7 = 0x4000005f
+K_KP8 = 0x40000060
+K_KP9 = 0x40000061
+K_KP_DIVIDE = 0x40000054
+K_KP_ENTER = 0x40000058
+K_KP_EQUALS = 0x40000067
+K_KP_MINUS = 0x40000056
+K_KP_MULTIPLY = 0x40000055
+K_KP_PERIOD = 0x40000063
+K_KP_PLUS = 0x40000057
+K_LALT = 18
+K_LCTRL = 17
+K_LEFT = 0x40000050
+K_LEFTBRACKET = 91
+K_LEFTPAREN = 40
+K_LESS = 60
+K_LMETA = 0x400000e3
+K_LSHIFT = 16
+K_LSUPER = 0x400000e3
+K_MENU = 0x40000076
+K_MINUS = 45
+K_MODE = 0x40000101
+K_NUMLOCK = 0x40000053
+K_PAGEDOWN = 0x4000004e
+K_PAGEUP = 0x4000004b
+K_PAUSE = 0x40000048
+K_PERIOD = 46
+K_PLUS = 43
+K_POWER = 0x40000066
+K_PRINT = 0x40000046
+K_QUESTION = 63
+K_QUOTE = 39
+K_QUOTEDBL = 34
+K_RALT = 18
+K_RCTRL = 17
+K_RETURN = 13
+K_RIGHT = 0x4000004F
+K_RIGHTBRACKET = 93
+K_RIGHTPAREN = 41
+K_RMETA = 0x400000e3
+K_RSHIFT = 16
+K_RSUPER = 0x400000e3
+K_SCROLLOCK = 0x40000047
+K_SCROLLLOCK = 0x40000047
+K_SEMICOLON = 59
+K_SHIFT = 16
+K_SLASH = 92
+K_SPACE = 32
+K_SYSREQ = 0x4000009a
+K_TAB = 9
+K_UNDERSCORE = 95
+K_UNKNOWN = 0
+K_UP = 0x40000052
+K_a = 97
+K_b = 98
+K_c = 99
+K_d = 100
+K_e = 101
+K_f = 102
+K_g = 103
+K_h = 104
+K_i = 105
+K_j = 106
+K_k = 107
+K_l = 108
+K_m = 109
+K_n = 110
+K_o = 111
+K_p = 112
+K_q = 113
+K_r = 114
+K_s = 115
+K_t = 116
+K_u = 117
+K_v = 118
+K_w = 119
+K_x = 120
+K_y = 121
+K_z = 122
+MOUSEBUTTONDOWN = 5
+MOUSEBUTTONUP = 6
+MOUSEMOTION = 4
+MOUSEWHEEL = 7
+KEYDOWN = 2
+KEYUP = 3
+BUTTON_LEFT = 1
+BUTTON_MIDDLE = 2
+BUTTON_RIGHT = 3
+BUTTON_WHEELUP = 4
+BUTTON_WHEELDOWN = 5
+ACTIVEEVENT = 32768
+APPFOCUSMOUSE = 0
+APPMOUSEFOCUS = 0
+APPINPUTFOCUS = 1
+APPACTIVE = 2
+WINDOWENTER = 32783
+WINDOWLEAVE = 32784
+DOUBLEBUF = 0x40000000
+FULLSCREEN = -0x80000000
+HWACCEL = 256
+HWPALETTE = 0x20000000
+HWSURFACE = 1
+NOEVENT = 0
+NOFRAME = 32
+NUMEVENTS = 32
+OPENGL = 2
+QUIT = 12
+RESIZABLE = 16
+RLEACCEL = 16384
+RLEACCELOK = 8192
+SRCALPHA = 65536
+SRCCOLORKEY = 4096
+SWSURFACE = 0
+SYSWMEVENT = 13
+USEREVENT = 24
+
+# Blend modes for Surface.blit / Surface.blits / Surface.fill special_flags.
+# Integer values match pygame exactly, so pygame code using pygame.BLEND_ADD
+# etc. is source-compatible with pyjsdl.BLEND_ADD. The RGB_* names are pygame
+# aliases of the bare names; the RGBA_* names blend the alpha
+# channel too.
+#
+# On the GPU (display stage) path each flag maps to a Pixi sprite.blendMode
+# string; on the CPU (source surface canvas-2D) path it maps to a canvas
+# globalCompositeOperation string (see surface._gl_blend /
+# _ctx_blend). Pixi's blend modes differ from pygame's: in particular pygame
+# BLEND_SUB (dst - src) has no exact Pixi/Canvas equivalent in this build
+# (no 'subtract'), so it maps to 'difference' (|dst - src|) -- visually close
+# but not identical. The ADD modes are RGBA on the GPU (pygame's plain ADD is
+# RGB-only); for opaque sprites the result matches.
+BLEND_ADD = 0x1
+BLEND_SUB = 0x2
+BLEND_MULT = 0x3
+BLEND_MIN = 0x4
+BLEND_MAX = 0x5
+BLEND_RGBA_ADD = 0x6
+BLEND_RGBA_SUB = 0x7
+BLEND_RGBA_MULT = 0x8
+BLEND_RGBA_MIN = 0x9
+BLEND_RGBA_MAX = 0x10
+BLEND_RGB_ADD = 0x1
+BLEND_RGB_SUB = 0x2
+BLEND_RGB_MULT = 0x3
+BLEND_RGB_MIN = 0x4
+BLEND_RGB_MAX = 0x5
+BLEND_PREMULTIPLIED = 0x11
+BLEND_ALPHA_SDL2 = 0x12
+
